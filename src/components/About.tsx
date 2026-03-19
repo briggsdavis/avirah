@@ -162,7 +162,7 @@ export const About: React.FC = () => {
           className="max-w-3xl mx-auto"
         >
           <div className="w-px h-32 bg-deep-black/10 mx-auto mb-16" />
-          <h3 className="text-3xl md:text-5xl font-serif italic mb-12">"Linen is a dialogue between the earth and the skin."</h3>
+          <h3 className="text-3xl md:text-5xl font-serif mb-12">"Linen is a dialogue between the earth and the skin."</h3>
           <p className="text-[11px] tracking-[0.4em] uppercase text-taupe">The Philosophy of Presence</p>
         </motion.div>
       </section>

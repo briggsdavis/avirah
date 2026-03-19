@@ -56,9 +56,9 @@ export const Hero: React.FC<HeroProps> = ({ setPage, onProductClick }) => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, delay: 1.7 }}
-            className="text-5xl md:text-8xl font-serif italic text-white mb-12 lowercase"
+            className="text-5xl md:text-8xl font-serif text-white mb-12"
           >
-            the architectural edit
+            Avirah, the Fabric of Ease.
           </motion.h2>
           <motion.button
             initial={{ opacity: 0 }}
@@ -204,7 +204,7 @@ export const Hero: React.FC<HeroProps> = ({ setPage, onProductClick }) => {
             transition={{ duration: 1 }}
             className="text-center text-white"
           >
-            <h3 className="text-5xl md:text-7xl font-serif italic mb-6">art of desire</h3>
+            <h3 className="text-5xl md:text-7xl font-serif mb-6">Art of Desire</h3>
             <p className="text-[11px] tracking-[0.4em] uppercase">The Mediterranean Soul</p>
           </motion.div>
         </div>

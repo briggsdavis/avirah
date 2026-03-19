@@ -11,8 +11,8 @@ export const Contact: React.FC = () => {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1 }}
         >
-          <h1 className="text-4xl md:text-6xl font-serif italic lowercase mb-12">get in touch</h1>
-          <p className="text-lg font-serif italic text-taupe leading-relaxed mb-16">
+          <h1 className="text-4xl md:text-6xl font-serif mb-12">Get in Touch</h1>
+          <p className="text-lg font-serif text-taupe leading-relaxed mb-16">
             For inquiries regarding private appointments, seasonal edits, or order assistance, our team is at your presence.
           </p>
 

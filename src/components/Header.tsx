@@ -193,14 +193,16 @@ export const Header: React.FC<HeaderProps> = ({ setPage, currentPage, setCategor
               {/* Main Menu */}
               <div className="flex-1 flex flex-col justify-center px-6 md:px-24 space-y-8">
                 {menuItems.map((item) => (
-                  <div 
+                  <div
                     key={item.name}
                     onMouseEnter={() => setActiveSubMenu(item.subItems ? item.name : null)}
                     className="relative"
                   >
                     <button
                       onClick={() => {
-                        if (!item.subItems) {
+                        if (item.subItems) {
+                          setActiveSubMenu(activeSubMenu === item.name ? null : item.name);
+                        } else {
                           setPage(item.id);
                           setIsMenuOpen(false);
                         }
@@ -210,6 +212,23 @@ export const Header: React.FC<HeaderProps> = ({ setPage, currentPage, setCategor
                       {item.name}
                       {item.subItems && <span className="ml-4 text-sm font-sans tracking-widest opacity-0 group-hover:opacity-40 transition-opacity">EXPLORE</span>}
                     </button>
+                    {item.subItems && activeSubMenu === item.name && (
+                      <div className="md:hidden mt-4 ml-4 space-y-4">
+                        {item.subItems.map((sub) => (
+                          <button
+                            key={sub.name}
+                            onClick={() => {
+                              setPage('collection');
+                              setCategory(sub.category);
+                              setIsMenuOpen(false);
+                            }}
+                            className="block text-xl font-serif text-deep-black/60 hover:text-deep-black transition-colors"
+                          >
+                            {sub.name}
+                          </button>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 ))}
               </div>

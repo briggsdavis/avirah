@@ -80,7 +80,7 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
             transition={{ duration: 0.8 }}
           >
             <p className="text-[10px] tracking-[0.4em] text-taupe uppercase mb-4">{product.category}</p>
-            <h1 className="text-4xl md:text-5xl font-serif italic lowercase mb-6">{product.name}</h1>
+            <h1 className="text-4xl md:text-5xl font-serif mb-6">{product.name}</h1>
             <p className="text-2xl font-light tracking-widest text-deep-black/80">${product.price.toLocaleString()}</p>
           </motion.div>
 

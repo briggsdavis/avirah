@@ -38,8 +38,8 @@ export const Collection: React.FC<CollectionProps> = ({ category, searchQuery, o
         <p className="text-[10px] tracking-[0.4em] text-taupe mb-4 uppercase">
           {category ? `COLLECTION / ${category}` : 'SHOP ALL'}
         </p>
-        <h1 className="text-4xl md:text-5xl font-serif italic lowercase mb-12">
-          {category ? category.toLowerCase() : 'the digital flagship'}
+        <h1 className="text-4xl md:text-5xl font-serif mb-12">
+          {category || 'The Digital Flagship'}
         </h1>
         
         {/* Top Filters */}
