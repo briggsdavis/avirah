@@ -107,7 +107,7 @@ export const Header: React.FC<HeaderProps> = ({ setPage, currentPage, setCategor
             }} 
             className={`group cursor-pointer transition-colors ${isScrolled ? 'text-deep-black' : 'text-white'}`}
           >
-            <h1 className="text-3xl md:text-4xl font-serif tracking-[0.6em] transition-transform group-hover:scale-105">
+            <h1 className="text-3xl md:text-4xl font-serif tracking-[0.6em] transition-all group-hover:underline underline-offset-4">
               AVIRAH
             </h1>
           </motion.button>
